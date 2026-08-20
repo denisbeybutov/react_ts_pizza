@@ -20,6 +20,8 @@ const SinglePizza: FC<SinglePizzaProps> = ({pizza, updatePizza, deletePizza}) =>
         deletePizza(pizza.id);
     }
 
+    console.log('a')
+
     return (
         <div className="pizza">
             <img src={`/images/${pizza.img}`} alt={pizza.title} />
